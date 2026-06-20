@@ -1,0 +1,86 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-container {
+    background: rgb(255, 255, 255);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.instructions {
+    color: #666;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.input-section {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    width: 80px;
+    font-size: 1rem;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    outline: none;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: #de1111c9;
+    color: rgb(7, 0, 0);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#message {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin: 15px 0;
+    color: #444;
+}
+
+#scoreBoard {
+    font-size: 0.9rem;
+    color: #777;
+}
+
+.hidden {
+    display: none;
+}
+
+#restartBtn {
+    background-color: #28a745;
+    margin-top: 15px;
+    margin-left: 0;
+}
+
+#restartBtn:hover {
+    background-color: #218838;
+}
